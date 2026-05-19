@@ -1,0 +1,421 @@
+body {
+  background: linear-gradient(135deg, #000000, #275a34b0);
+  font-family: 'Poppins', sans-serif;
+}
+
+
+.contaier2,
+.skills-section,
+.project-section,
+.contact-section{
+    padding: 60px 0;
+}
+
+                                       /* Bagian 1*/
+
+.hero {
+  height: 100vh;
+}
+
+/* TEXT ANIMATION */
+.hero-text {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: 3s;
+}
+
+.hero-text.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.text-info{
+     color: #1abc9c !important; 
+}
+
+/*  LINGKARAN */
+.circle {
+  width: 300px;
+  height: 300px;
+  background: #1abc9c;
+  border-radius: 50%;
+  position: relative;
+  overflow: visible; /* penting: biar gambar bisa keluar */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  left: 100px;     /* geser ke kanan */
+}
+
+/* GAMBAR KELUAR LINGKARAN */
+.circle img {
+  width: 350px;
+  position: absolute;
+  bottom: -10px;   /* keluar ke bawah */
+  left: 10px;     /* geser ke kanan */
+  z-index: 2;
+  transition: 0.5s;
+}
+
+/* efek hover biar makin hidup */
+.circle:hover img {
+  transform: scale(1.05);
+}
+
+/* IMAGE ANIMATION */
+.hero-img {
+  opacity: 0;
+  transform: translateX(50px);
+  transition: 5s; /* IMAGE WAKTU */
+
+}
+
+.hero-img.show {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* HOVER EFFECT */
+.circle:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 30px #1abc9c;
+}
+
+/* SOCIAL ICON */
+.social a {
+  color: #1abc9c;
+  margin-right: 15px;
+  font-size: 20px;
+  transition: 0.3s;
+}
+
+.social a:hover {
+  color: white;
+}
+
+
+/* NAVBAR */
+.navbar {
+  background: linear-gradient(to right, #000000, #0f2027);
+  backdrop-filter: blur(10px);
+}
+
+/* LINK */
+.nav-link {
+  color:white;
+  transition: 0.3s;
+}
+
+.nav-link:hover {
+  color: #1abc9c ;
+}
+
+/* ACTIVE MENU */
+.nav-link.active1{
+    color: #1abc9c;
+}
+
+/* BRAND */
+.navbar-brand {
+  color: white;
+}
+
+
+
+.hero-text {
+  max-width: 500px;
+}
+
+.hero-img {
+  display: flex;
+  justify-content: center;
+}
+
+
+
+                                     /* BAGIAN 2*/
+
+
+
+/* IMAGE CIRCLE */
+.about-circle {
+  width: 220px;
+  height: 220px;
+  background: #1abc9c;
+  border-radius: 50%;
+  position: relative;
+  overflow: visible;
+  margin: auto;
+  transition: 0.5s;
+}
+
+/* IMAGE */
+.about-circle img {
+  width: 300px;
+  position: absolute;
+  bottom: -20px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2;
+  transition: 0.5s;
+}
+
+/* HOVER EFFECT */
+.about-circle:hover {
+  box-shadow: 0 0 30px #1abc9c;
+}
+
+.about-circle:hover img {
+  transform: translateX(-50%) scale(1.05);
+}
+
+/* TEXT WIDTH BIAR RAPI */
+.about-text {
+  max-width: 500px;
+}
+
+/* ANIMATION */
+.about-img,
+.about-text {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: 1s;
+}
+
+.about-img.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.about-text.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+
+                                     /*bagian 3*/
+
+
+
+
+/* SKILL ITEM */
+.skill {
+  margin-bottom: 25px;
+}
+
+/* PROGRESS BAR */
+.progress {
+  height: 8px;
+  background: #ddd;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.progress-bar {
+  width: 0;
+  height: 100%;
+  background: #1abc9c;
+  border-radius: 10px;
+  transition: width 1.5s ease;
+}
+
+/* ANIMATION WRAPPER */
+.skills-section .row {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: 1s;
+}
+
+.skills-section.show .row {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+
+
+                           /*Bagian 4*/
+
+.menu-card{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    min-height:110px;
+    background:#011b14;
+    color:white;
+    text-decoration:none;
+    border-radius:20px;
+    padding:22px;
+    font-size:22px;
+    font-weight:600;
+    transition:.3s;
+    box-shadow:0 10px 20px rgba(0,0,0,0.2);
+   
+}
+
+.menu-card:hover{
+    background:#e7eae9;
+    transform:translateY(-10px);
+}
+
+
+
+/* CARD */
+.project-card {
+  border-radius: 20px;
+  overflow: hidden;
+  position: relative;
+  cursor: pointer;
+  transition: 0.4s;
+}
+
+/* IMAGE */
+.project-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  transition: 0.5s;
+}
+
+.img{
+   width: 100%;
+  height: 200px;
+}
+
+/* HOVER EFFECT */
+.project-card:hover img {
+  transform: scale(1.1);
+  filter: brightness(70%);
+}
+
+/* OVERLAY */
+.project-card::after {
+  content: "View Project";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  opacity: 0;
+  transition: 0.4s;
+}
+
+.project-card:hover::after {
+  opacity: 1;
+}
+
+/* ANIMATION MASUK */
+.project-item {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: 0.6s;
+}
+
+.project-item.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.project-item1 {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: 0.6s;
+  display: flex;
+  justify-content: center;
+}
+
+.project-item1.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.kata{
+ text-align: center;
+ color:#aedad1b9;
+
+ border: none;
+}
+
+
+
+
+
+
+
+                                   /*BAGIAN 5*/
+
+
+
+
+
+/* BOX */
+.contact-box {
+  background: rgba(255,255,255,0.05);
+  padding: 30px;
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+}
+
+/* INPUT */
+.form-control {
+  background: rgba(255,255,255,0.1);
+  border: none;
+  color: white;
+}
+
+.form-control::placeholder {
+  color: #ccc;
+}
+
+/* BUTTON */
+.btn-send {
+  background: #1abc9c;
+  color: black;
+  padding: 10px 25px;
+  border-radius: 20px;
+  transition: 0.3s;
+}
+
+.btn-send:hover {
+  background: white;
+}
+
+/* ICON */
+.contact-info i {
+  margin-right: 10px;
+  color: #1abc9c;
+}
+
+/* ANIMATION */
+.contact-box {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: 1s;
+}
+
+.contact-box.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+                              /* bagian 6 */
+
+.footer-section {
+  background: rgba(255,255,255,0.05);
+  padding: 30px;
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+}
+
+.paragraf1{
+  text-align: center;
+  color: white;
+  
+  
+}
+
+
+
+
